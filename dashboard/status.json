@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:25:35.742Z",
+  "updatedAt": "2026-11-29T18:02:00.573Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-29T09:24:47.243Z",
+      "checkedAt": "2026-11-29T18:01:17.379Z",
       "status": "operational",
-      "responseMs": 6929,
+      "responseMs": 7442,
       "httpStatus": 200,
       "pageTitle": "Events",
       "components": [
@@ -62,9 +62,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-29T09:24:47.500Z",
+      "checkedAt": "2026-11-29T18:01:17.740Z",
       "status": "operational",
-      "responseMs": 214,
+      "responseMs": 286,
       "httpStatus": 200,
       "components": [
         {
@@ -94,7 +94,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "35 day(s) until renewal"
+          "detail": "34 day(s) until renewal"
         }
       ]
     },
@@ -111,9 +111,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-29T09:25:06.442Z",
+      "checkedAt": "2026-11-29T18:01:37.491Z",
       "status": "operational",
-      "responseMs": 17809,
+      "responseMs": 18323,
       "httpStatus": 200,
       "pageTitle": "Trustee Bonds",
       "components": [
@@ -159,9 +159,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-29T09:25:33.994Z",
+      "checkedAt": "2026-11-29T18:01:59.657Z",
       "status": "operational",
-      "responseMs": 27352,
+      "responseMs": 21930,
       "components": [
         {
           "name": "Page loads",
@@ -200,9 +200,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-29T09:25:34.953Z",
+      "checkedAt": "2026-11-29T18:02:00.097Z",
       "status": "operational",
-      "responseMs": 944,
+      "responseMs": 409,
       "httpStatus": 200,
       "components": [
         {
@@ -249,9 +249,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-29T09:25:35.706Z",
+      "checkedAt": "2026-11-29T18:02:00.547Z",
       "status": "operational",
-      "responseMs": 646,
+      "responseMs": 399,
       "httpStatus": 200,
       "components": [
         {
