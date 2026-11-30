@@ -691,5 +691,16 @@
     "raisedBy": "Cortney",
     "notes": "Portal was up and fast when checked, Softr and Airtable status pages normal. Nick found a short Softr backend error (database connection pool) at 10:43 AM CST that cleared in about a minute. Cause on the Softr side, nothing on our Airtable, zaps or service.",
     "fixEmail": "Replied that Softr had a few minute outage around 10:43 AM, tested after and everything is loading and fast."
+  },
+  {
+    "projectId": "jordan-ranch-portal",
+    "date": "2026-11-28",
+    "request": "Rooms (Note about greyed out rooms)",
+    "issue": "Text change: add a note for facilitators under the Hotel Room Assignments title explaining greyed out (locked) rooms.",
+    "definition": "Maintenance",
+    "subDefinition": "New Feature",
+    "raisedBy": "Cortney",
+    "notes": "Added to the subtitle of the facilitator Hotel Room Assignments table on the Softr portal, after the existing text. Published 30 November 2026. Same text added to the new portal. Follow up to the locked rooms request (row 62).",
+    "fixEmail": ""
   }
 ]
