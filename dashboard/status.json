@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:20:55.908Z",
+  "updatedAt": "2026-12-01T10:01:20.662Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-30T21:20:13.575Z",
+      "checkedAt": "2026-12-01T10:00:40.028Z",
       "status": "operational",
-      "responseMs": 7287,
+      "responseMs": 7094,
       "httpStatus": 200,
       "pageTitle": "Events",
       "components": [
@@ -45,7 +45,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "66 day(s) until renewal"
+          "detail": "65 day(s) until renewal"
         }
       ]
     },
@@ -62,9 +62,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-30T21:20:13.802Z",
+      "checkedAt": "2026-12-01T10:00:40.439Z",
       "status": "operational",
-      "responseMs": 204,
+      "responseMs": 307,
       "httpStatus": 200,
       "components": [
         {
@@ -111,9 +111,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-30T21:20:33.398Z",
+      "checkedAt": "2026-12-01T10:00:59.779Z",
       "status": "operational",
-      "responseMs": 18240,
+      "responseMs": 18075,
       "httpStatus": 200,
       "pageTitle": "Trustee Bonds",
       "components": [
@@ -142,7 +142,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "66 day(s) until renewal"
+          "detail": "65 day(s) until renewal"
         }
       ]
     },
@@ -159,9 +159,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-30T21:20:55.268Z",
+      "checkedAt": "2026-12-01T10:01:19.404Z",
       "status": "operational",
-      "responseMs": 21642,
+      "responseMs": 19298,
       "components": [
         {
           "name": "Page loads",
@@ -183,7 +183,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "94 day(s) until renewal"
+          "detail": "93 day(s) until renewal"
         }
       ]
     },
@@ -200,9 +200,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-30T21:20:55.603Z",
+      "checkedAt": "2026-12-01T10:01:19.706Z",
       "status": "operational",
-      "responseMs": 312,
+      "responseMs": 268,
       "httpStatus": 200,
       "components": [
         {
@@ -232,7 +232,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "63 day(s) until renewal"
+          "detail": "62 day(s) until renewal"
         }
       ]
     },
@@ -249,9 +249,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-11-30T21:20:55.889Z",
+      "checkedAt": "2026-12-01T10:01:20.642Z",
       "status": "operational",
-      "responseMs": 259,
+      "responseMs": 871,
       "httpStatus": 200,
       "components": [
         {
@@ -281,7 +281,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "73 day(s) until renewal"
+          "detail": "72 day(s) until renewal"
         }
       ]
     }

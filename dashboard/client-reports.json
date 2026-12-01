@@ -702,5 +702,16 @@
     "raisedBy": "Cortney",
     "notes": "Added to the subtitle of the facilitator Hotel Room Assignments table on the Softr portal, after the existing text. Published 30 November 2026. Same text added to the new portal. Follow up to the locked rooms request (row 62).",
     "fixEmail": "30 Nov: \"Done. That note is now showing under the Hotel Room Assignments title on the facilitator page.\" Sent with a screenshot, Nick on Cc."
+  },
+  {
+    "projectId": "jordan-ranch-portal",
+    "date": "2026-12-01",
+    "request": "Rooms (Greyed out rooms note on admin side)",
+    "issue": "Text change: show the Hotel Room Assignments note (N/A beds and greyed out rooms) to admins too.",
+    "definition": "Maintenance",
+    "subDefinition": "New Feature",
+    "raisedBy": "Cortney",
+    "notes": "The admin Hotel Room Assignments table on the Softr portal now has the same line under the title as the facilitator table, word for word. Published 1 December 2026 and checked on the live admin page. Same text added for admins in the new portal. Follow up to rows 62 and 65.",
+    "fixEmail": "1 Dec: \"Done. The admin side now shows the same note under the Hotel Room Assignments title, so you see what the facilitator sees.\" Nick on Cc."
   }
 ]
