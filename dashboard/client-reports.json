@@ -713,5 +713,16 @@
     "raisedBy": "Cortney",
     "notes": "The admin Hotel Room Assignments table on the Softr portal now has the same line under the title as the facilitator table, word for word. Published 1 December 2026 and checked on the live admin page. Same text added for admins in the new portal. Follow up to rows 62 and 65.",
     "fixEmail": "1 Dec: \"Done. The admin side now shows the same note under the Hotel Room Assignments title, so you see what the facilitator sees.\" Nick on Cc."
+  },
+  {
+    "projectId": "jordan-ranch-portal",
+    "date": "2026-12-01",
+    "request": "Comment emails (Cortney's own comments not emailing facilitators)",
+    "issue": "Comments written by Cortney sent no email to the facilitator. Comments by other admins and by facilitators were sending fine.",
+    "definition": "Maintenance",
+    "subDefinition": "Bug",
+    "raisedBy": "Cortney",
+    "notes": "Zapier zap NOTIF - New Comment Created: since the 15 Oct change (stop copying Cortney on her own comments) the Admin Comment path skipped comments written by Cortney and no path picked them up, so runs ended Successful with 0 tasks. 49 of her comments on 10 events, 15 Oct to 30 Nov. Fixed 1 Dec in v21: new path Admin Comment by Cortney, emails the facilitator, CC Mike only. Tested by replaying one run (Casa De David, 30 Nov): Sent 1 new Message. Old comments not re-sent; all are still in the portal. Follow-up 1 Dec 10:34 PM: Cortney asked when it started and said it affected recent events (Cc Nick, Frank, Mike). Answered the same night with the start date and a spreadsheet of the 49 comments by event, showing which facilitators have not commented since (6 of 10 events).",
+    "fixEmail": "1 Dec 8:49 PM: \"Yes, the comment emails are going out. While investigating, I noticed your own comments were not emailing the facilitators, and that is fixed now.\" 1 Dec about 10:55 PM: \"It started on October 15. That is when I changed the comment emails so you would not get copies of your own comments anymore. What I did not catch is that it also stopped the email going to the facilitator whenever you were the one commenting. Comments from the other admins and from facilitators were going out fine the whole time. Yours are fixed now and I tested it today. I attached a list of your comments and events since October 15 so you can see who to follow up with.\""
   }
 ]
