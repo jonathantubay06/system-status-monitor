@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:46:58.311Z",
+  "updatedAt": "2026-12-05T21:00:48.559Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-05T12:46:16.302Z",
+      "checkedAt": "2026-12-05T21:00:07.444Z",
       "status": "operational",
-      "responseMs": 6676,
+      "responseMs": 6769,
       "httpStatus": 200,
       "pageTitle": "Events",
       "components": [
@@ -62,9 +62,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-05T12:46:16.475Z",
+      "checkedAt": "2026-12-05T21:00:07.683Z",
       "status": "operational",
-      "responseMs": 160,
+      "responseMs": 220,
       "httpStatus": 200,
       "components": [
         {
@@ -111,9 +111,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-05T12:46:35.220Z",
+      "checkedAt": "2026-12-05T21:00:26.411Z",
       "status": "operational",
-      "responseMs": 17797,
+      "responseMs": 17801,
       "httpStatus": 200,
       "pageTitle": "Trustee Bonds",
       "components": [
@@ -159,9 +159,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-05T12:46:57.831Z",
+      "checkedAt": "2026-12-05T21:00:48.000Z",
       "status": "operational",
-      "responseMs": 22481,
+      "responseMs": 21378,
       "components": [
         {
           "name": "Page loads",
@@ -200,9 +200,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-05T12:46:58.077Z",
+      "checkedAt": "2026-12-05T21:00:48.287Z",
       "status": "operational",
-      "responseMs": 232,
+      "responseMs": 272,
       "httpStatus": 200,
       "components": [
         {
@@ -249,9 +249,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-05T12:46:58.291Z",
+      "checkedAt": "2026-12-05T21:00:48.542Z",
       "status": "operational",
-      "responseMs": 202,
+      "responseMs": 234,
       "httpStatus": 200,
       "components": [
         {
