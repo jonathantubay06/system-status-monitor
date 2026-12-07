@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:48:46.863Z",
+  "updatedAt": "2026-12-07T00:46:52.271Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-06T18:48:04.562Z",
+      "checkedAt": "2026-12-07T00:46:10.914Z",
       "status": "operational",
-      "responseMs": 8609,
+      "responseMs": 7319,
       "httpStatus": 200,
       "pageTitle": "Events",
       "components": [
@@ -62,9 +62,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-06T18:48:04.894Z",
+      "checkedAt": "2026-12-07T00:46:11.256Z",
       "status": "operational",
-      "responseMs": 250,
+      "responseMs": 320,
       "httpStatus": 200,
       "components": [
         {
@@ -94,7 +94,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "85 day(s) until renewal"
+          "detail": "84 day(s) until renewal"
         }
       ]
     },
@@ -111,9 +111,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-06T18:48:24.964Z",
+      "checkedAt": "2026-12-07T00:46:31.046Z",
       "status": "operational",
-      "responseMs": 18487,
+      "responseMs": 18403,
       "httpStatus": 200,
       "pageTitle": "Trustee Bonds",
       "components": [
@@ -159,9 +159,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-06T18:48:46.213Z",
+      "checkedAt": "2026-12-07T00:46:51.653Z",
       "status": "operational",
-      "responseMs": 20885,
+      "responseMs": 20398,
       "components": [
         {
           "name": "Page loads",
@@ -183,7 +183,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "88 day(s) until renewal"
+          "detail": "87 day(s) until renewal"
         }
       ]
     },
@@ -200,56 +200,7 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-06T18:48:46.514Z",
-      "status": "operational",
-      "responseMs": 282,
-      "httpStatus": 200,
-      "components": [
-        {
-          "name": "Page loads",
-          "status": "operational"
-        },
-        {
-          "name": "Header",
-          "status": "operational"
-        },
-        {
-          "name": "Navigation",
-          "status": "operational"
-        },
-        {
-          "name": "Products",
-          "status": "operational"
-        },
-        {
-          "name": "Cart",
-          "status": "operational"
-        },
-        {
-          "name": "Footer",
-          "status": "operational"
-        },
-        {
-          "name": "SSL certificate",
-          "status": "operational",
-          "detail": "57 day(s) until renewal"
-        }
-      ]
-    },
-    {
-      "airtableId": "rec2MN3De2lduBeCe",
-      "name": "AnomalyX",
-      "type": "shopify",
-      "url": "https://anomalyx.fit/",
-      "alertEmail": "",
-      "id": "anomalyx",
-      "checkPage": "",
-      "loginEmail": "",
-      "loginPassword": "",
-      "group": "",
-      "alertThreshold": 0,
-      "alertChannel": "email",
-      "checkedAt": "2026-12-06T18:48:46.841Z",
+      "checkedAt": "2026-12-07T00:46:51.975Z",
       "status": "operational",
       "responseMs": 303,
       "httpStatus": 200,
@@ -281,7 +232,56 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "67 day(s) until renewal"
+          "detail": "56 day(s) until renewal"
+        }
+      ]
+    },
+    {
+      "airtableId": "rec2MN3De2lduBeCe",
+      "name": "AnomalyX",
+      "type": "shopify",
+      "url": "https://anomalyx.fit/",
+      "alertEmail": "",
+      "id": "anomalyx",
+      "checkPage": "",
+      "loginEmail": "",
+      "loginPassword": "",
+      "group": "",
+      "alertThreshold": 0,
+      "alertChannel": "email",
+      "checkedAt": "2026-12-07T00:46:52.247Z",
+      "status": "operational",
+      "responseMs": 251,
+      "httpStatus": 200,
+      "components": [
+        {
+          "name": "Page loads",
+          "status": "operational"
+        },
+        {
+          "name": "Header",
+          "status": "operational"
+        },
+        {
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "Products",
+          "status": "operational"
+        },
+        {
+          "name": "Cart",
+          "status": "operational"
+        },
+        {
+          "name": "Footer",
+          "status": "operational"
+        },
+        {
+          "name": "SSL certificate",
+          "status": "operational",
+          "detail": "66 day(s) until renewal"
         }
       ]
     }
