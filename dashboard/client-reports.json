@@ -724,5 +724,27 @@
     "raisedBy": "Cortney",
     "notes": "Zapier zap NOTIF - New Comment Created: since the 15 Oct change (stop copying Cortney on her own comments) the Admin Comment path skipped comments written by Cortney and no path picked them up, so runs ended Successful with 0 tasks. 49 of her comments on 10 events, 15 Oct to 30 Nov. Fixed 1 Dec in v21: new path Admin Comment by Cortney, emails the facilitator, CC Mike only. Tested by replaying one run (Casa De David, 30 Nov): Sent 1 new Message. Old comments not re-sent; all are still in the portal. Follow-up 1 Dec 10:34 PM: Cortney asked when it started and said it affected recent events (Cc Nick, Frank, Mike). Answered the same night with the start date and a spreadsheet of the 49 comments by event, showing which facilitators have not commented since (6 of 10 events).",
     "fixEmail": "1 Dec 8:49 PM: \"Yes, the comment emails are going out. While investigating, I noticed your own comments were not emailing the facilitators, and that is fixed now.\" 1 Dec about 10:55 PM: \"It started on October 15. That is when I changed the comment emails so you would not get copies of your own comments anymore. What I did not catch is that it also stopped the email going to the facilitator whenever you were the one commenting. Comments from the other admins and from facilitators were going out fine the whole time. Yours are fixed now and I tested it today. I attached a list of your comments and events since October 15 so you can see who to follow up with.\""
+  },
+  {
+    "projectId": "jordan-ranch-portal",
+    "date": "2026-12-09",
+    "request": "Event Portal Link (facilitator's magic link no longer valid)",
+    "issue": "Facilitator Ellen Massey (Class 71 of Arrow Leadership, 1 to 5 March 2027) could not open the portal with her link, and a resent link gave the same error.",
+    "definition": "Maintenance",
+    "subDefinition": "",
+    "raisedBy": "Cortney",
+    "notes": "The event was fine. The stored portal (magic) link was empty on every portal user: Softr's connection removed it from all 254 user records on 8 Dec 2026 at 7:23 PM PH. Who or what triggered that is not known yet. The resend failed because the event kept an old copy of the link. Fix for Ellen: generated a new link for her in Softr Users, confirmed it reached Airtable, and updated the link copy on her event so Remind Facilitator sends the new one. Email and password sign-in was not affected. Still open: new links for the other 253 users and their events, and finding the cause.",
+    "fixEmail": "Hi Cortney, Ellen's event was fine, the issue was her portal link. I've set up a new one for her, here it is: [link]. You can forward that to her, or click Remind Facilitator on her event and she'll get the same link. Let me know if she still has trouble. Thanks, Jojo"
+  },
+  {
+    "projectId": "jordan-ranch-portal",
+    "date": "2026-12-05",
+    "request": "Kim Gonzalez (events without a client attached)",
+    "issue": "Some of Kim Gonzalez's events had no client attached, so they did not show under their client.",
+    "definition": "Maintenance",
+    "subDefinition": "Airtable Issue",
+    "raisedBy": "Cortney",
+    "notes": "An event keeps the client in two places: the typed client name and a link to the client record. The Clients pages use the link. Kim had 45 events: 9 had the name typed but no link, and 4 from 2024 had no client at all. Linked the 9 by exact name match (PowerHouse Church, Genesis Team, Texas Throwers Camp) and set the 4 from 2024 to PowerHouse Church based on her other events from that time. All 45 now have a client. Cause: the Airtable automation \"New Event - Link Client\" has been switched off since 13 May 2026, so events created after that got the name but no link. Also linked 60 other events with the same gap (40 arriving Jun 2026 to Feb 2027, 20 arriving May 2027 onward). Still open: the automation is still off, and about 28 events name a client that has no client record yet.",
+    "fixEmail": "Hi Cortney, I went through all of Kim's events and they all have a client attached now. Most had the client name typed in but weren't attached to the client record, and four older ones from 2024 had no client at all, so I put those under PowerHouse Church like her other events from that time. Let me know if any of those should be different. Thanks, Jojo"
   }
 ]

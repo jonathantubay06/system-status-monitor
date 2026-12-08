@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:58:42.470Z",
+  "updatedAt": "2026-12-08T19:59:05.423Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,11 +14,10 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T07:57:56.166Z",
-      "status": "operational",
-      "responseMs": 6935,
-      "httpStatus": 200,
-      "pageTitle": "Events",
+      "checkedAt": "2026-12-08T19:57:22.475Z",
+      "status": "down",
+      "responseMs": 24173,
+      "error": "Magic link expired",
       "components": [
         {
           "name": "Page loads",
@@ -26,28 +25,24 @@
         },
         {
           "name": "Login",
-          "status": "operational"
+          "status": "down",
+          "detail": "Magic link expired or invalid"
         },
         {
-          "name": "Navigation",
-          "status": "operational"
-        },
-        {
-          "name": "No errors",
-          "status": "operational",
-          "detail": null
+          "name": "App content",
+          "status": "down"
         },
         {
           "name": "Data loads",
-          "status": "operational",
-          "detail": "10 record(s) found"
+          "status": "down"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "58 day(s) until renewal"
         }
-      ]
+      ],
+      "screenshot": "screenshots/jordan-ranch-portal.jpg"
     },
     {
       "airtableId": "recUS1iqlfWojro2l",
@@ -62,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T07:57:56.598Z",
+      "checkedAt": "2026-12-08T19:57:22.759Z",
       "status": "operational",
-      "responseMs": 363,
+      "responseMs": 262,
       "httpStatus": 200,
       "components": [
         {
@@ -111,11 +106,10 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T07:58:16.222Z",
-      "status": "operational",
-      "responseMs": 18191,
-      "httpStatus": 200,
-      "pageTitle": "Trustee Bonds",
+      "checkedAt": "2026-12-08T19:58:45.153Z",
+      "status": "down",
+      "responseMs": 24044,
+      "error": "Magic link expired",
       "components": [
         {
           "name": "Page loads",
@@ -123,28 +117,24 @@
         },
         {
           "name": "Login",
-          "status": "operational"
+          "status": "down",
+          "detail": "Magic link expired or invalid"
         },
         {
-          "name": "Navigation",
-          "status": "operational"
-        },
-        {
-          "name": "No errors",
-          "status": "operational",
-          "detail": null
+          "name": "App content",
+          "status": "down"
         },
         {
           "name": "Data loads",
-          "status": "operational",
-          "detail": "Content detected"
+          "status": "down"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "58 day(s) until renewal"
         }
-      ]
+      ],
+      "screenshot": "screenshots/george-adams-insurance-gai.jpg"
     },
     {
       "airtableId": "recPyNs4klp4TqijD",
@@ -159,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T07:58:41.144Z",
+      "checkedAt": "2026-12-08T19:59:04.839Z",
       "status": "operational",
-      "responseMs": 24566,
+      "responseMs": 18979,
       "components": [
         {
           "name": "Page loads",
@@ -183,7 +173,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "86 day(s) until renewal"
+          "detail": "88 day(s) until renewal"
         }
       ]
     },
@@ -200,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T07:58:41.961Z",
+      "checkedAt": "2026-12-08T19:59:05.155Z",
       "status": "operational",
-      "responseMs": 783,
+      "responseMs": 294,
       "httpStatus": 200,
       "components": [
         {
@@ -249,9 +239,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T07:58:42.446Z",
+      "checkedAt": "2026-12-08T19:59:05.404Z",
       "status": "operational",
-      "responseMs": 422,
+      "responseMs": 229,
       "httpStatus": 200,
       "components": [
         {
