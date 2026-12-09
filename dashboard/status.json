@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:27:56.166Z",
+  "updatedAt": "2026-12-09T18:11:26.059Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T04:26:11.120Z",
+      "checkedAt": "2026-12-09T18:09:36.752Z",
       "status": "down",
-      "responseMs": 23785,
+      "responseMs": 24049,
       "error": "Magic link expired",
       "components": [
         {
@@ -39,7 +39,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "58 day(s) until renewal"
+          "detail": "57 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/jordan-ranch-portal.jpg"
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T04:26:11.374Z",
+      "checkedAt": "2026-12-09T18:09:37.124Z",
       "status": "operational",
-      "responseMs": 234,
+      "responseMs": 309,
       "httpStatus": 200,
       "components": [
         {
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T04:27:31.808Z",
+      "checkedAt": "2026-12-09T18:10:58.865Z",
       "status": "down",
-      "responseMs": 23724,
+      "responseMs": 24041,
       "error": "Magic link expired",
       "components": [
         {
@@ -131,7 +131,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "58 day(s) until renewal"
+          "detail": "57 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/george-adams-insurance-gai.jpg"
@@ -149,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T04:27:54.996Z",
+      "checkedAt": "2026-12-09T18:11:24.997Z",
       "status": "operational",
-      "responseMs": 22245,
+      "responseMs": 24765,
       "components": [
         {
           "name": "Page loads",
@@ -190,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T04:27:55.907Z",
+      "checkedAt": "2026-12-09T18:11:25.492Z",
       "status": "operational",
-      "responseMs": 899,
+      "responseMs": 472,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +239,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T04:27:56.151Z",
+      "checkedAt": "2026-12-09T18:11:26.035Z",
       "status": "operational",
-      "responseMs": 229,
+      "responseMs": 494,
       "httpStatus": 200,
       "components": [
         {
