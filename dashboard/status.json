@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:59:05.423Z",
+  "updatedAt": "2026-12-09T04:27:56.166Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T19:57:22.475Z",
+      "checkedAt": "2026-12-09T04:26:11.120Z",
       "status": "down",
-      "responseMs": 24173,
+      "responseMs": 23785,
       "error": "Magic link expired",
       "components": [
         {
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T19:57:22.759Z",
+      "checkedAt": "2026-12-09T04:26:11.374Z",
       "status": "operational",
-      "responseMs": 262,
+      "responseMs": 234,
       "httpStatus": 200,
       "components": [
         {
@@ -89,7 +89,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "83 day(s) until renewal"
+          "detail": "82 day(s) until renewal"
         }
       ]
     },
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T19:58:45.153Z",
+      "checkedAt": "2026-12-09T04:27:31.808Z",
       "status": "down",
-      "responseMs": 24044,
+      "responseMs": 23724,
       "error": "Magic link expired",
       "components": [
         {
@@ -149,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T19:59:04.839Z",
+      "checkedAt": "2026-12-09T04:27:54.996Z",
       "status": "operational",
-      "responseMs": 18979,
+      "responseMs": 22245,
       "components": [
         {
           "name": "Page loads",
@@ -173,7 +173,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "88 day(s) until renewal"
+          "detail": "87 day(s) until renewal"
         }
       ]
     },
@@ -190,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T19:59:05.155Z",
+      "checkedAt": "2026-12-09T04:27:55.907Z",
       "status": "operational",
-      "responseMs": 294,
+      "responseMs": 899,
       "httpStatus": 200,
       "components": [
         {
@@ -222,7 +222,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "55 day(s) until renewal"
+          "detail": "54 day(s) until renewal"
         }
       ]
     },
@@ -239,7 +239,7 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-08T19:59:05.404Z",
+      "checkedAt": "2026-12-09T04:27:56.151Z",
       "status": "operational",
       "responseMs": 229,
       "httpStatus": 200,
@@ -271,7 +271,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "65 day(s) until renewal"
+          "detail": "64 day(s) until renewal"
         }
       ]
     }
