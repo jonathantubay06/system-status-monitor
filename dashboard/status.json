@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:11:26.059Z",
+  "updatedAt": "2026-12-10T07:38:55.655Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T18:09:36.752Z",
+      "checkedAt": "2026-12-10T07:36:29.184Z",
       "status": "down",
-      "responseMs": 24049,
+      "responseMs": 24129,
       "error": "Magic link expired",
       "components": [
         {
@@ -39,7 +39,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "57 day(s) until renewal"
+          "detail": "56 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/jordan-ranch-portal.jpg"
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T18:09:37.124Z",
+      "checkedAt": "2026-12-10T07:36:29.468Z",
       "status": "operational",
-      "responseMs": 309,
+      "responseMs": 257,
       "httpStatus": 200,
       "components": [
         {
@@ -89,7 +89,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "82 day(s) until renewal"
+          "detail": "81 day(s) until renewal"
         }
       ]
     },
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T18:10:58.865Z",
+      "checkedAt": "2026-12-10T07:37:53.279Z",
       "status": "down",
-      "responseMs": 24041,
+      "responseMs": 24143,
       "error": "Magic link expired",
       "components": [
         {
@@ -131,7 +131,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "57 day(s) until renewal"
+          "detail": "56 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/george-adams-insurance-gai.jpg"
@@ -149,9 +149,10 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T18:11:24.997Z",
-      "status": "operational",
-      "responseMs": 24765,
+      "checkedAt": "2026-12-10T07:38:55.092Z",
+      "status": "down",
+      "responseMs": 17618,
+      "error": "Login redirect failed",
       "components": [
         {
           "name": "Page loads",
@@ -159,23 +160,16 @@
         },
         {
           "name": "Login",
-          "status": "operational"
-        },
-        {
-          "name": "Navigation",
-          "status": "operational"
-        },
-        {
-          "name": "No errors",
-          "status": "operational",
-          "detail": null
+          "status": "down",
+          "detail": "Still on login page after submit"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "87 day(s) until renewal"
+          "detail": "86 day(s) until renewal"
         }
-      ]
+      ],
+      "screenshot": "screenshots/kingdomland-playwatch.jpg"
     },
     {
       "airtableId": "recZmxIPvPMwHPcq8",
@@ -190,9 +184,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T18:11:25.492Z",
+      "checkedAt": "2026-12-10T07:38:55.363Z",
       "status": "operational",
-      "responseMs": 472,
+      "responseMs": 249,
       "httpStatus": 200,
       "components": [
         {
@@ -222,7 +216,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "54 day(s) until renewal"
+          "detail": "53 day(s) until renewal"
         }
       ]
     },
@@ -239,9 +233,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-09T18:11:26.035Z",
+      "checkedAt": "2026-12-10T07:38:55.635Z",
       "status": "operational",
-      "responseMs": 494,
+      "responseMs": 248,
       "httpStatus": 200,
       "components": [
         {
@@ -271,7 +265,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "64 day(s) until renewal"
+          "detail": "63 day(s) until renewal"
         }
       ]
     }
