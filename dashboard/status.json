@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:42:20.843Z",
+  "updatedAt": "2026-12-11T15:50:38.725Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-11T00:40:17.156Z",
+      "checkedAt": "2026-12-11T15:48:53.805Z",
       "status": "down",
-      "responseMs": 24110,
+      "responseMs": 23745,
       "error": "Magic link expired",
       "components": [
         {
@@ -39,7 +39,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "56 day(s) until renewal"
+          "detail": "55 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/jordan-ranch-portal.jpg"
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-11T00:40:17.538Z",
+      "checkedAt": "2026-12-11T15:48:54.126Z",
       "status": "operational",
-      "responseMs": 294,
+      "responseMs": 254,
       "httpStatus": 200,
       "components": [
         {
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-11T00:41:39.725Z",
+      "checkedAt": "2026-12-11T15:50:14.905Z",
       "status": "down",
-      "responseMs": 24005,
+      "responseMs": 23796,
       "error": "Magic link expired",
       "components": [
         {
@@ -131,7 +131,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "56 day(s) until renewal"
+          "detail": "55 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/george-adams-insurance-gai.jpg"
@@ -149,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-11T00:42:19.350Z",
+      "checkedAt": "2026-12-11T15:50:37.680Z",
       "status": "operational",
-      "responseMs": 37133,
+      "responseMs": 21807,
       "components": [
         {
           "name": "Page loads",
@@ -173,7 +173,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "86 day(s) until renewal"
+          "detail": "85 day(s) until renewal"
         }
       ]
     },
@@ -190,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-11T00:42:20.454Z",
+      "checkedAt": "2026-12-11T15:50:38.052Z",
       "status": "operational",
-      "responseMs": 1077,
+      "responseMs": 350,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +239,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-11T00:42:20.819Z",
+      "checkedAt": "2026-12-11T15:50:38.697Z",
       "status": "operational",
-      "responseMs": 311,
+      "responseMs": 611,
       "httpStatus": 200,
       "components": [
         {
