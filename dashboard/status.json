@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:38:55.655Z",
+  "updatedAt": "2026-12-11T00:42:20.843Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-10T07:36:29.184Z",
+      "checkedAt": "2026-12-11T00:40:17.156Z",
       "status": "down",
-      "responseMs": 24129,
+      "responseMs": 24110,
       "error": "Magic link expired",
       "components": [
         {
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-10T07:36:29.468Z",
+      "checkedAt": "2026-12-11T00:40:17.538Z",
       "status": "operational",
-      "responseMs": 257,
+      "responseMs": 294,
       "httpStatus": 200,
       "components": [
         {
@@ -89,7 +89,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "81 day(s) until renewal"
+          "detail": "80 day(s) until renewal"
         }
       ]
     },
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-10T07:37:53.279Z",
+      "checkedAt": "2026-12-11T00:41:39.725Z",
       "status": "down",
-      "responseMs": 24143,
+      "responseMs": 24005,
       "error": "Magic link expired",
       "components": [
         {
@@ -149,10 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-10T07:38:55.092Z",
-      "status": "down",
-      "responseMs": 17618,
-      "error": "Login redirect failed",
+      "checkedAt": "2026-12-11T00:42:19.350Z",
+      "status": "operational",
+      "responseMs": 37133,
       "components": [
         {
           "name": "Page loads",
@@ -160,16 +159,23 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Still on login page after submit"
+          "status": "operational"
+        },
+        {
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "86 day(s) until renewal"
         }
-      ],
-      "screenshot": "screenshots/kingdomland-playwatch.jpg"
+      ]
     },
     {
       "airtableId": "recZmxIPvPMwHPcq8",
@@ -184,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-10T07:38:55.363Z",
+      "checkedAt": "2026-12-11T00:42:20.454Z",
       "status": "operational",
-      "responseMs": 249,
+      "responseMs": 1077,
       "httpStatus": 200,
       "components": [
         {
@@ -216,7 +222,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "53 day(s) until renewal"
+          "detail": "52 day(s) until renewal"
         }
       ]
     },
@@ -233,9 +239,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-10T07:38:55.635Z",
+      "checkedAt": "2026-12-11T00:42:20.819Z",
       "status": "operational",
-      "responseMs": 248,
+      "responseMs": 311,
       "httpStatus": 200,
       "components": [
         {
@@ -265,7 +271,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "63 day(s) until renewal"
+          "detail": "62 day(s) until renewal"
         }
       ]
     }
