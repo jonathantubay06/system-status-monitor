@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:59:13.678Z",
+  "updatedAt": "2026-12-12T23:32:33.539Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,10 +14,11 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T07:57:31.359Z",
+      "checkedAt": "2026-12-12T23:30:51.294Z",
       "status": "down",
-      "responseMs": 24217,
-      "error": "Magic link expired",
+      "responseMs": 47624,
+      "httpStatus": 200,
+      "pageTitle": "Sign in",
       "components": [
         {
           "name": "Page loads",
@@ -25,21 +26,26 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "down",
+          "detail": "No data detected"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "89 day(s) until renewal"
+          "detail": "88 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/jordan-ranch-portal.jpg"
@@ -57,9 +63,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T07:57:31.650Z",
+      "checkedAt": "2026-12-12T23:30:51.661Z",
       "status": "operational",
-      "responseMs": 266,
+      "responseMs": 319,
       "httpStatus": 200,
       "components": [
         {
@@ -106,9 +112,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T07:58:53.844Z",
+      "checkedAt": "2026-12-12T23:32:13.319Z",
       "status": "down",
-      "responseMs": 24008,
+      "responseMs": 23887,
       "error": "Magic link expired",
       "components": [
         {
@@ -131,7 +137,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "89 day(s) until renewal"
+          "detail": "88 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/george-adams-insurance-gai.jpg"
@@ -149,9 +155,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T07:59:13.172Z",
+      "checkedAt": "2026-12-12T23:32:32.771Z",
       "status": "operational",
-      "responseMs": 18650,
+      "responseMs": 18572,
       "components": [
         {
           "name": "Page loads",
@@ -190,9 +196,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T07:59:13.456Z",
+      "checkedAt": "2026-12-12T23:32:33.168Z",
       "status": "operational",
-      "responseMs": 261,
+      "responseMs": 376,
       "httpStatus": 200,
       "components": [
         {
@@ -222,7 +228,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "51 day(s) until renewal"
+          "detail": "50 day(s) until renewal"
         }
       ]
     },
@@ -239,9 +245,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T07:59:13.663Z",
+      "checkedAt": "2026-12-12T23:32:33.518Z",
       "status": "operational",
-      "responseMs": 184,
+      "responseMs": 299,
       "httpStatus": 200,
       "components": [
         {
@@ -271,7 +277,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "61 day(s) until renewal"
+          "detail": "60 day(s) until renewal"
         }
       ]
     }
