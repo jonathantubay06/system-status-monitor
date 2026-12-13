@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:32:33.539Z",
+  "updatedAt": "2026-12-13T10:13:49.647Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,15 +14,15 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T23:30:51.294Z",
+      "checkedAt": "2026-12-13T10:11:29.843Z",
       "status": "down",
-      "responseMs": 47624,
-      "httpStatus": 200,
-      "pageTitle": "Sign in",
+      "responseMs": 36449,
+      "httpStatus": 403,
+      "pageTitle": "",
       "components": [
         {
           "name": "Page loads",
-          "status": "operational"
+          "status": "degraded"
         },
         {
           "name": "Login",
@@ -30,7 +30,7 @@
         },
         {
           "name": "Navigation",
-          "status": "operational"
+          "status": "degraded"
         },
         {
           "name": "No errors",
@@ -63,9 +63,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T23:30:51.661Z",
+      "checkedAt": "2026-12-13T10:11:30.077Z",
       "status": "operational",
-      "responseMs": 319,
+      "responseMs": 220,
       "httpStatus": 200,
       "components": [
         {
@@ -95,7 +95,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "79 day(s) until renewal"
+          "detail": "78 day(s) until renewal"
         }
       ]
     },
@@ -112,27 +112,33 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T23:32:13.319Z",
+      "checkedAt": "2026-12-13T10:13:27.795Z",
       "status": "down",
-      "responseMs": 23887,
-      "error": "Magic link expired",
+      "responseMs": 36455,
+      "httpStatus": 403,
+      "pageTitle": "",
       "components": [
         {
           "name": "Page loads",
-          "status": "operational"
+          "status": "degraded"
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "degraded"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "down",
+          "detail": "No data detected"
         },
         {
           "name": "SSL certificate",
@@ -155,9 +161,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T23:32:32.771Z",
+      "checkedAt": "2026-12-13T10:13:49.070Z",
       "status": "operational",
-      "responseMs": 18572,
+      "responseMs": 20460,
       "components": [
         {
           "name": "Page loads",
@@ -179,7 +185,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "84 day(s) until renewal"
+          "detail": "83 day(s) until renewal"
         }
       ]
     },
@@ -196,9 +202,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T23:32:33.168Z",
+      "checkedAt": "2026-12-13T10:13:49.420Z",
       "status": "operational",
-      "responseMs": 376,
+      "responseMs": 338,
       "httpStatus": 200,
       "components": [
         {
@@ -245,9 +251,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-12T23:32:33.518Z",
+      "checkedAt": "2026-12-13T10:13:49.626Z",
       "status": "operational",
-      "responseMs": 299,
+      "responseMs": 193,
       "httpStatus": 200,
       "components": [
         {
