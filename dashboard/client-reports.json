@@ -768,5 +768,16 @@
     "raisedBy": "Cortney",
     "notes": "Added two Airtable fields: Room Bookings \"Locked room text\" (room and reason, like 208 (Chef)) and Events \"Locked Rooms\" (all locked rooms of the event joined). Checked against all 40 locked room rows on 21 events, no mismatch. Softr: Locked Rooms added to the Upcoming Events cards (own line under the row) and to the event page top block after Hotel Occupancy. Checked in preview, published 14 Dec, confirmed on the live portal as admin. Events with no locked rooms show a dash. Past Events tab not changed. Follow-up 15 Dec: Cortney said the reason is not needed on the at-a-glance line (they put who is in the room in Bed 1 and the specifics in the reason), keep the reason in the edit form. Changed the Airtable formula so the line shows room numbers only, like 210, 110. Checked all 40 locked rooms on 21 events and the live event page. Reason field and edit form not changed.",
     "fixEmail": "Replied 14 Dec: done and live. A Locked Rooms line shows on each event on the Events page and at the top of the event page next to Hotel Occupancy, with the room and the reason. Events with no locked rooms show a dash. Asked her to say if she wants it to look different or something is off. Replied 15 Dec 10:57 AM: the reason is removed, the Locked Rooms line now shows just the room numbers, like 210, 110, and the reason is still there when editing a room."
+  },
+  {
+    "projectId": "jordan-ranch-portal",
+    "date": "2026-12-15",
+    "request": "Comments (Cortney received her own comment by email)",
+    "issue": "Cortney got an email copy of a comment she wrote herself.",
+    "definition": "Maintenance",
+    "subDefinition": "Edge Case",
+    "raisedBy": "Cortney",
+    "notes": "Nothing was broken. Her comments email the facilitator of the event (fix of 1 Dec), and on this event the facilitator is her own Cortney at Jordan Ranch account, so the facilitator email went to her. Changed the comment zap (v22): when she comments on an event where she is the facilitator, the email goes to Mike only and not to her. Client events unchanged. Filter test passed for a client event; no test email sent. Previous version v21 is kept and can be restored.",
+    "fixEmail": "Replied 15 Dec 10:08 PM: it came to her because she is the facilitator on that event and her comments email the facilitator. Changed it so she will not get her own comments on events where she is the facilitator. Nothing changes for events with a client as facilitator."
   }
 ]
