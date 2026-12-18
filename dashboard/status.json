@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:02:23.822Z",
+  "updatedAt": "2026-12-18T04:03:58.423Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-18T00:00:40.086Z",
+      "checkedAt": "2026-12-18T04:02:17.495Z",
       "status": "down",
-      "responseMs": 23838,
+      "responseMs": 24112,
       "error": "Magic link expired",
       "components": [
         {
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-18T00:00:40.491Z",
+      "checkedAt": "2026-12-18T04:02:17.772Z",
       "status": "operational",
-      "responseMs": 325,
+      "responseMs": 255,
       "httpStatus": 200,
       "components": [
         {
@@ -89,7 +89,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "74 day(s) until renewal"
+          "detail": "73 day(s) until renewal"
         }
       ]
     },
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-18T00:02:02.113Z",
+      "checkedAt": "2026-12-18T04:03:39.904Z",
       "status": "down",
-      "responseMs": 23938,
+      "responseMs": 24011,
       "error": "Magic link expired",
       "components": [
         {
@@ -149,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-18T00:02:22.878Z",
+      "checkedAt": "2026-12-18T04:03:57.860Z",
       "status": "operational",
-      "responseMs": 19921,
+      "responseMs": 17234,
       "components": [
         {
           "name": "Page loads",
@@ -173,7 +173,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "79 day(s) until renewal"
+          "detail": "78 day(s) until renewal"
         }
       ]
     },
@@ -190,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-18T00:02:23.354Z",
+      "checkedAt": "2026-12-18T04:03:58.159Z",
       "status": "operational",
-      "responseMs": 453,
+      "responseMs": 279,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +239,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-18T00:02:23.801Z",
+      "checkedAt": "2026-12-18T04:03:58.403Z",
       "status": "operational",
-      "responseMs": 397,
+      "responseMs": 220,
       "httpStatus": 200,
       "components": [
         {
