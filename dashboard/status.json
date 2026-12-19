@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:00:25.839Z",
+  "updatedAt": "2026-12-19T08:52:48.937Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-19T02:58:43.321Z",
+      "checkedAt": "2026-12-19T08:51:05.037Z",
       "status": "down",
-      "responseMs": 24149,
+      "responseMs": 24083,
       "error": "Magic link expired",
       "components": [
         {
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-19T02:58:43.602Z",
+      "checkedAt": "2026-12-19T08:51:05.459Z",
       "status": "operational",
-      "responseMs": 248,
+      "responseMs": 298,
       "httpStatus": 200,
       "components": [
         {
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-19T03:00:05.866Z",
+      "checkedAt": "2026-12-19T08:52:27.567Z",
       "status": "down",
-      "responseMs": 24036,
+      "responseMs": 23972,
       "error": "Magic link expired",
       "components": [
         {
@@ -149,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-19T03:00:24.957Z",
+      "checkedAt": "2026-12-19T08:52:47.797Z",
       "status": "operational",
-      "responseMs": 18356,
+      "responseMs": 19320,
       "components": [
         {
           "name": "Page loads",
@@ -190,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-19T03:00:25.282Z",
+      "checkedAt": "2026-12-19T08:52:48.164Z",
       "status": "operational",
-      "responseMs": 302,
+      "responseMs": 334,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +239,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-19T03:00:25.815Z",
+      "checkedAt": "2026-12-19T08:52:48.908Z",
       "status": "operational",
-      "responseMs": 240,
+      "responseMs": 492,
       "httpStatus": 200,
       "components": [
         {
