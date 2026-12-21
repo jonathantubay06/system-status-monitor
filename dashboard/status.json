@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:55:42.880Z",
+  "updatedAt": "2026-12-21T17:25:35.277Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,10 +14,11 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-21T07:53:58.953Z",
+      "checkedAt": "2026-12-21T17:23:51.006Z",
       "status": "down",
-      "responseMs": 23844,
-      "error": "Magic link expired",
+      "responseMs": 47652,
+      "httpStatus": 200,
+      "pageTitle": "Sign in",
       "components": [
         {
           "name": "Page loads",
@@ -25,16 +26,21 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "down",
+          "detail": "No data detected"
         },
         {
           "name": "SSL certificate",
@@ -57,9 +63,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-21T07:53:59.293Z",
+      "checkedAt": "2026-12-21T17:23:51.463Z",
       "status": "operational",
-      "responseMs": 287,
+      "responseMs": 397,
       "httpStatus": 200,
       "components": [
         {
@@ -106,9 +112,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-21T07:55:20.846Z",
+      "checkedAt": "2026-12-21T17:25:12.910Z",
       "status": "down",
-      "responseMs": 23904,
+      "responseMs": 23936,
       "error": "Magic link expired",
       "components": [
         {
@@ -149,9 +155,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-21T07:55:41.798Z",
+      "checkedAt": "2026-12-21T17:25:34.174Z",
       "status": "operational",
-      "responseMs": 20141,
+      "responseMs": 20293,
       "components": [
         {
           "name": "Page loads",
@@ -190,9 +196,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-21T07:55:42.115Z",
+      "checkedAt": "2026-12-21T17:25:34.570Z",
       "status": "operational",
-      "responseMs": 302,
+      "responseMs": 380,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +245,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-21T07:55:42.845Z",
+      "checkedAt": "2026-12-21T17:25:35.251Z",
       "status": "operational",
-      "responseMs": 684,
+      "responseMs": 647,
       "httpStatus": 200,
       "components": [
         {
