@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:36:16.709Z",
+  "updatedAt": "2026-12-22T18:18:25.461Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-22T11:34:31.008Z",
+      "checkedAt": "2026-12-22T18:16:47.275Z",
       "status": "down",
-      "responseMs": 24097,
+      "responseMs": 24087,
       "error": "Magic link expired",
       "components": [
         {
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-22T11:34:31.378Z",
+      "checkedAt": "2026-12-22T18:16:47.650Z",
       "status": "operational",
-      "responseMs": 331,
+      "responseMs": 301,
       "httpStatus": 200,
       "components": [
         {
@@ -106,10 +106,11 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-22T11:35:54.270Z",
-      "status": "down",
-      "responseMs": 24188,
-      "error": "Magic link expired",
+      "checkedAt": "2026-12-22T18:18:04.044Z",
+      "status": "operational",
+      "responseMs": 47914,
+      "httpStatus": 200,
+      "pageTitle": "Login",
       "components": [
         {
           "name": "Page loads",
@@ -117,24 +118,28 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "operational",
+          "detail": "Content detected"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "79 day(s) until renewal"
         }
-      ],
-      "screenshot": "screenshots/george-adams-insurance-gai.jpg"
+      ]
     },
     {
       "airtableId": "recPyNs4klp4TqijD",
@@ -149,9 +154,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-22T11:36:15.694Z",
+      "checkedAt": "2026-12-22T18:18:24.496Z",
       "status": "operational",
-      "responseMs": 20759,
+      "responseMs": 19732,
       "components": [
         {
           "name": "Page loads",
@@ -190,9 +195,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-22T11:36:16.361Z",
+      "checkedAt": "2026-12-22T18:18:24.883Z",
       "status": "operational",
-      "responseMs": 655,
+      "responseMs": 359,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +244,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-22T11:36:16.681Z",
+      "checkedAt": "2026-12-22T18:18:25.439Z",
       "status": "operational",
-      "responseMs": 306,
+      "responseMs": 285,
       "httpStatus": 200,
       "components": [
         {
