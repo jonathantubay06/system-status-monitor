@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:36:30.551Z",
+  "updatedAt": "2026-12-23T22:13:14.993Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,9 +14,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-23T17:34:47.347Z",
+      "checkedAt": "2026-12-23T22:11:32.640Z",
       "status": "down",
-      "responseMs": 23807,
+      "responseMs": 23998,
       "error": "Magic link expired",
       "components": [
         {
@@ -57,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-23T17:34:47.818Z",
+      "checkedAt": "2026-12-23T22:11:33.024Z",
       "status": "operational",
-      "responseMs": 440,
+      "responseMs": 321,
       "httpStatus": 200,
       "components": [
         {
@@ -106,9 +106,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-23T17:36:08.526Z",
+      "checkedAt": "2026-12-23T22:12:54.720Z",
       "status": "down",
-      "responseMs": 23793,
+      "responseMs": 23967,
       "error": "Magic link expired",
       "components": [
         {
@@ -149,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-23T17:36:29.187Z",
+      "checkedAt": "2026-12-23T22:13:14.030Z",
       "status": "operational",
-      "responseMs": 19709,
+      "responseMs": 18473,
       "components": [
         {
           "name": "Page loads",
@@ -190,9 +190,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-23T17:36:30.200Z",
+      "checkedAt": "2026-12-23T22:13:14.463Z",
       "status": "operational",
-      "responseMs": 986,
+      "responseMs": 386,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +239,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-23T17:36:30.528Z",
+      "checkedAt": "2026-12-23T22:13:14.971Z",
       "status": "operational",
-      "responseMs": 275,
+      "responseMs": 465,
       "httpStatus": 200,
       "components": [
         {
@@ -271,7 +271,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "50 day(s) until renewal"
+          "detail": "49 day(s) until renewal"
         }
       ]
     }
