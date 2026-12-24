@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:34:52.142Z",
+  "updatedAt": "2026-12-24T09:23:03.554Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,10 +14,11 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T02:33:08.924Z",
+      "checkedAt": "2026-12-24T09:21:26.353Z",
       "status": "down",
-      "responseMs": 23774,
-      "error": "Magic link expired",
+      "responseMs": 47435,
+      "httpStatus": 200,
+      "pageTitle": "Sign in",
       "components": [
         {
           "name": "Page loads",
@@ -25,16 +26,21 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "down",
+          "detail": "No data detected"
         },
         {
           "name": "SSL certificate",
@@ -57,9 +63,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T02:33:09.266Z",
+      "checkedAt": "2026-12-24T09:21:26.716Z",
       "status": "operational",
-      "responseMs": 281,
+      "responseMs": 293,
       "httpStatus": 200,
       "components": [
         {
@@ -106,10 +112,11 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T02:34:29.941Z",
-      "status": "down",
-      "responseMs": 23778,
-      "error": "Magic link expired",
+      "checkedAt": "2026-12-24T09:22:41.940Z",
+      "status": "operational",
+      "responseMs": 47404,
+      "httpStatus": 200,
+      "pageTitle": "Login",
       "components": [
         {
           "name": "Page loads",
@@ -117,24 +124,28 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "operational",
+          "detail": "Content detected"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "77 day(s) until renewal"
         }
-      ],
-      "screenshot": "screenshots/george-adams-insurance-gai.jpg"
+      ]
     },
     {
       "airtableId": "recPyNs4klp4TqijD",
@@ -149,9 +160,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T02:34:50.872Z",
+      "checkedAt": "2026-12-24T09:23:02.793Z",
       "status": "operational",
-      "responseMs": 20086,
+      "responseMs": 19979,
       "components": [
         {
           "name": "Page loads",
@@ -190,9 +201,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T02:34:51.460Z",
+      "checkedAt": "2026-12-24T09:23:03.109Z",
       "status": "operational",
-      "responseMs": 573,
+      "responseMs": 295,
       "httpStatus": 200,
       "components": [
         {
@@ -239,9 +250,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T02:34:52.123Z",
+      "checkedAt": "2026-12-24T09:23:03.532Z",
       "status": "operational",
-      "responseMs": 287,
+      "responseMs": 381,
       "httpStatus": 200,
       "components": [
         {
