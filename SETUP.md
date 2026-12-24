@@ -102,6 +102,19 @@ Go to your Netlify site **Site settings > Environment variables** and add:
 
 ---
 
+## Hourly Trigger (Netlify)
+
+`netlify/functions/trigger-health-check.mjs` starts the GitHub workflow every hour, because GitHub delays its own schedule by hours. The GitHub schedule stays as a backup.
+
+1. On GitHub, create a **fine-grained token**: only the `system-status-monitor` repository, permission **Actions: Read and write**.
+2. In Netlify, open **projecthealthmonitoring > Project configuration > Environment variables** and add `HEALTH_CHECK_GITHUB_TOKEN` (mark it secret, Production context).
+3. It starts as a **dry run** and only writes a log line. Check it under **Logs & metrics > Functions > trigger-health-check**.
+4. To turn it on, add `HEALTH_TRIGGER_MODE` with the value `live` (Production context) and redeploy. To turn it off, delete that variable and redeploy.
+
+Scheduled functions run on the live site only, not on deploy previews. On a preview, use **Run now** on the function's page. Renew the token before it expires: with an expired token the function logs `HTTP 401` and no check starts.
+
+---
+
 ## Local Development
 
 ### Prerequisites
@@ -169,6 +182,8 @@ This runs the full health check cycle:
 
 ## Testing
 
+Run the trigger tests with `npm test` (no network, no real token).
+
 ### Test Email (without affecting live data)
 
 Send a test health report with dummy data using curl (Windows-compatible, single line):
@@ -208,6 +223,9 @@ Replace the webhook URL with your actual Slack webhook URL.
 ## Architecture
 
 ```
+Netlify (trigger-health-check.mjs, hourly)
+  └── starts GitHub Actions (monitor.yml)
+
 GitHub Actions (monitor.yml)
   └── scripts/monitor.js        # Runs health checks on all projects
        ├── Airtable              # Reads project list & stores results
