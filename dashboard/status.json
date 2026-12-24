@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:23:03.554Z",
+  "updatedAt": "2026-12-24T16:43:22.337Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -14,11 +14,10 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T09:21:26.353Z",
+      "checkedAt": "2026-12-24T16:41:38.662Z",
       "status": "down",
-      "responseMs": 47435,
-      "httpStatus": 200,
-      "pageTitle": "Sign in",
+      "responseMs": 24101,
+      "error": "Magic link expired",
       "components": [
         {
           "name": "Page loads",
@@ -26,21 +25,16 @@
         },
         {
           "name": "Login",
-          "status": "operational"
+          "status": "down",
+          "detail": "Magic link expired or invalid"
         },
         {
-          "name": "Navigation",
-          "status": "operational"
-        },
-        {
-          "name": "No errors",
-          "status": "operational",
-          "detail": null
+          "name": "App content",
+          "status": "down"
         },
         {
           "name": "Data loads",
-          "status": "down",
-          "detail": "No data detected"
+          "status": "down"
         },
         {
           "name": "SSL certificate",
@@ -63,9 +57,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T09:21:26.716Z",
+      "checkedAt": "2026-12-24T16:41:38.927Z",
       "status": "operational",
-      "responseMs": 293,
+      "responseMs": 245,
       "httpStatus": 200,
       "components": [
         {
@@ -112,11 +106,10 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T09:22:41.940Z",
-      "status": "operational",
-      "responseMs": 47404,
-      "httpStatus": 200,
-      "pageTitle": "Login",
+      "checkedAt": "2026-12-24T16:43:00.940Z",
+      "status": "down",
+      "responseMs": 24094,
+      "error": "Magic link expired",
       "components": [
         {
           "name": "Page loads",
@@ -124,28 +117,24 @@
         },
         {
           "name": "Login",
-          "status": "operational"
+          "status": "down",
+          "detail": "Magic link expired or invalid"
         },
         {
-          "name": "Navigation",
-          "status": "operational"
-        },
-        {
-          "name": "No errors",
-          "status": "operational",
-          "detail": null
+          "name": "App content",
+          "status": "down"
         },
         {
           "name": "Data loads",
-          "status": "operational",
-          "detail": "Content detected"
+          "status": "down"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "77 day(s) until renewal"
         }
-      ]
+      ],
+      "screenshot": "screenshots/george-adams-insurance-gai.jpg"
     },
     {
       "airtableId": "recPyNs4klp4TqijD",
@@ -160,9 +149,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T09:23:02.793Z",
-      "status": "operational",
-      "responseMs": 19979,
+      "checkedAt": "2026-12-24T16:43:21.793Z",
+      "status": "degraded",
+      "responseMs": 18315,
       "components": [
         {
           "name": "Page loads",
@@ -174,7 +163,7 @@
         },
         {
           "name": "Navigation",
-          "status": "operational"
+          "status": "degraded"
         },
         {
           "name": "No errors",
@@ -186,7 +175,8 @@
           "status": "operational",
           "detail": "72 day(s) until renewal"
         }
-      ]
+      ],
+      "screenshot": "screenshots/kingdomland-playwatch.jpg"
     },
     {
       "airtableId": "recZmxIPvPMwHPcq8",
@@ -201,9 +191,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T09:23:03.109Z",
+      "checkedAt": "2026-12-24T16:43:22.086Z",
       "status": "operational",
-      "responseMs": 295,
+      "responseMs": 272,
       "httpStatus": 200,
       "components": [
         {
@@ -250,9 +240,9 @@
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-24T09:23:03.532Z",
+      "checkedAt": "2026-12-24T16:43:22.322Z",
       "status": "operational",
-      "responseMs": 381,
+      "responseMs": 210,
       "httpStatus": 200,
       "components": [
         {
