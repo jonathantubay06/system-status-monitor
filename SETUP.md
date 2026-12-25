@@ -173,7 +173,7 @@ npm run monitor
 This runs the full health check cycle:
 - Fetches project list from Airtable
 - Runs Playwright-based health checks on each project
-- Updates `dashboard/status.json` and `dashboard/history.json`
+- Updates `dashboard/status.json` and `dashboard/history.json` (both public: `scripts/public-result.js` lists the fields that may appear, login details stay in Airtable)
 - Sends email alerts (via SendGrid) and Slack alerts (via webhook) if sites are confirmed down
 
 > **Note:** Slack alerts only fire when a site has 2 consecutive failures. On the first local run, no alerts will be sent.
@@ -182,7 +182,7 @@ This runs the full health check cycle:
 
 ## Testing
 
-Run the trigger tests with `npm test` (no network, no real token).
+Run the tests with `npm test` (no network, no real token).
 
 ### Test Email (without affecting live data)
 
@@ -234,7 +234,7 @@ GitHub Actions (monitor.yml)
 
 Netlify Functions
   ├── send-report.js             # On-demand health report emails
-  ├── get-projects.js            # API: list projects
+  ├── get-projects.js            # API: list projects (admin password required)
   ├── add-project.js             # API: add project
   ├── update-project.js          # API: update project
   └── delete-project.js          # API: delete project

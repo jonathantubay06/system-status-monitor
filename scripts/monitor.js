@@ -2,6 +2,7 @@ require('dotenv').config();
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
+const { publicResult } = require('./public-result');
 
 const AIRTABLE_BASE_ID = process.env.AIRTABLE_BASE_ID;
 const AIRTABLE_TOKEN   = process.env.AIRTABLE_TOKEN;
@@ -440,7 +441,11 @@ async function customCheck(project, browser) {
       '[class*="sidebar"]',
       'a[href="/"]', // Home link is a common nav indicator
     ].join(', ')).count().catch(() => 0);
-    components.push({ name: 'Navigation', status: hasNav > 0 ? 'operational' : 'degraded' });
+    components.push({
+      name: 'Navigation',
+      status: hasNav > 0 ? 'operational' : 'degraded',
+      ...(hasNav > 0 ? {} : { detail: `No menu found on ${new URL(page.url()).pathname}` }),
+    });
 
     const pageText = await page.locator('body').innerText().catch(() => '');
     const errorPatterns = [/something went wrong/i, /internal server error/i, /access denied/i, /page not found/i];
@@ -623,7 +628,7 @@ function parseCSV(text) {
       if (!ping.reachable) {
         console.log(`DOWN (domain unreachable)`);
         const result = { status: 'down', responseMs: 0, error: 'Domain unreachable - server did not respond', components: [{ name: 'Page loads', status: 'down' }] };
-        results.push({ ...project, checkedAt: new Date().toISOString(), ...result });
+        results.push(publicResult(project, result));
         continue;
       }
     }
@@ -701,7 +706,7 @@ function parseCSV(text) {
       if (shot) { result.screenshot = shot; console.log(`  >> Screenshot saved: ${shot}`); }
     }
 
-    results.push({ ...project, checkedAt: new Date().toISOString(), ...result });
+    results.push(publicResult(project, result));
   }
 
   if (browser) await browser.close();
