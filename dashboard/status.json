@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:05:21.912Z",
+  "updatedAt": "2026-12-25T23:05:15.767Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,10 +11,11 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2026-12-25T22:03:36.979Z",
+      "checkedAt": "2026-12-25T23:03:32.513Z",
       "status": "down",
-      "responseMs": 23927,
-      "error": "Magic link expired",
+      "responseMs": 47718,
+      "httpStatus": 200,
+      "pageTitle": "Sign in",
       "components": [
         {
           "name": "Page loads",
@@ -22,21 +23,26 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "down",
+          "detail": "No data detected"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "76 day(s) until renewal"
+          "detail": "75 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/jordan-ranch-portal.jpg"
@@ -51,9 +57,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2026-12-25T22:03:37.409Z",
+      "checkedAt": "2026-12-25T23:03:32.883Z",
       "status": "operational",
-      "responseMs": 338,
+      "responseMs": 310,
       "httpStatus": 200,
       "components": [
         {
@@ -97,9 +103,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2026-12-25T22:04:59.125Z",
+      "checkedAt": "2026-12-25T23:04:54.122Z",
       "status": "down",
-      "responseMs": 23964,
+      "responseMs": 23873,
       "error": "Magic link expired",
       "components": [
         {
@@ -122,7 +128,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "76 day(s) until renewal"
+          "detail": "75 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/george-adams-insurance-gai.jpg"
@@ -137,9 +143,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2026-12-25T22:05:20.797Z",
+      "checkedAt": "2026-12-25T23:05:14.845Z",
       "status": "degraded",
-      "responseMs": 18383,
+      "responseMs": 17979,
       "components": [
         {
           "name": "Page loads",
@@ -177,9 +183,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2026-12-25T22:05:21.235Z",
+      "checkedAt": "2026-12-25T23:05:15.215Z",
       "status": "operational",
-      "responseMs": 418,
+      "responseMs": 357,
       "httpStatus": 200,
       "components": [
         {
@@ -209,7 +215,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "38 day(s) until renewal"
+          "detail": "37 day(s) until renewal"
         }
       ]
     },
@@ -223,9 +229,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2026-12-25T22:05:21.889Z",
+      "checkedAt": "2026-12-25T23:05:15.746Z",
       "status": "operational",
-      "responseMs": 313,
+      "responseMs": 368,
       "httpStatus": 200,
       "components": [
         {
@@ -255,7 +261,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "48 day(s) until renewal"
+          "detail": "47 day(s) until renewal"
         }
       ]
     }
