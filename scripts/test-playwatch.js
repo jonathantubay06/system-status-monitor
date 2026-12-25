@@ -2,11 +2,13 @@
 // Run: node scripts/test-playwatch.js
 // This loads the same customCheck logic from monitor.js but only runs it for Playwatch.
 
+require('dotenv').config();
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-// Read the current Playwatch config from status.json so we use real credentials
+// The address comes from status.json. The login comes from PLAYWATCH_EMAIL and
+// PLAYWATCH_PASSWORD in your local .env, because status.json is public.
 const statusPath = path.join(__dirname, '..', 'dashboard', 'status.json');
 const status = JSON.parse(fs.readFileSync(statusPath, 'utf8'));
 const project = status.results.find(r => r.id === 'kingdomland-playwatch');
@@ -19,7 +21,7 @@ if (!project) {
 console.log('═══════════════════════════════════════════════');
 console.log('Testing:', project.name);
 console.log('URL:    ', project.url);
-console.log('Email:  ', project.loginEmail);
+console.log('Email:  ', process.env.PLAYWATCH_EMAIL);
 console.log('═══════════════════════════════════════════════\n');
 
 // ─── Inline customCheck (copied from monitor.js) ─────────────────────────────
@@ -42,8 +44,8 @@ async function customCheck(project, browser) {
     components.push({ name: 'Page loads', status: httpOk ? 'operational' : 'degraded' });
     if (!httpOk) { await context.close(); return { status: 'down', responseMs: Date.now() - start, components }; }
 
-    const email    = project.loginEmail    || process.env.PLAYWATCH_EMAIL;
-    const password = project.loginPassword || process.env.PLAYWATCH_PASSWORD;
+    const email    = process.env.PLAYWATCH_EMAIL;
+    const password = process.env.PLAYWATCH_PASSWORD;
     if (!email || !password) {
       components.push({ name: 'Login', status: 'degraded', detail: 'No credentials configured' });
     } else {

@@ -7,7 +7,17 @@ function slugify(str) {
   return (str||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
 }
 
-exports.handler = async () => {
+const ch = () => ({ 'Content-Type':'application/json','Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'Authorization,Content-Type' });
+
+// Admin only: the records include login details.
+exports.handler = async (event) => {
+  if (event.httpMethod === 'OPTIONS') return { statusCode:200, headers:ch(), body:'' };
+
+  const token = (event.headers['authorization']||'').replace('Bearer ','');
+  if (!token || token !== process.env.ADMIN_PASSWORD) {
+    return { statusCode:401, headers:ch(), body:JSON.stringify({ error:'Unauthorized' }) };
+  }
+
   try {
     const res  = await fetch(`${BASE_URL}?view=Grid%20view`, {
       headers: { Authorization: `Bearer ${API_TOKEN}` }
@@ -31,13 +41,13 @@ exports.handler = async () => {
     }));
     return {
       statusCode: 200,
-      headers: { 'Content-Type':'application/json','Access-Control-Allow-Origin':'*' },
+      headers: ch(),
       body: JSON.stringify({ projects }),
     };
   } catch(e) {
     return {
       statusCode: 500,
-      headers: { 'Content-Type':'application/json','Access-Control-Allow-Origin':'*' },
+      headers: ch(),
       body: JSON.stringify({ error: e.message }),
     };
   }

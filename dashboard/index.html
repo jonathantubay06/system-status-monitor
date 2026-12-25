@@ -2406,7 +2406,7 @@ async function loadAdminProjects(){
   var list=document.getElementById('adminProjectList');
   list.innerHTML='<div style="color:var(--text-dim);font-size:0.78rem">Loading...</div>';
   try{
-    var res=await fetch('/.netlify/functions/get-projects');
+    var res=await fetch('/.netlify/functions/get-projects',{headers:{Authorization:'Bearer '+adminToken}});
     if(!res.ok)throw new Error('Backend not available ('+res.status+')');
     var data=await res.json();
     if(!data.projects||!data.projects.length){list.innerHTML='<div style="color:var(--text-dim);font-size:0.78rem">No projects yet.</div>';return}
