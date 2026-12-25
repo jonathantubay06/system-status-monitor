@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-25T01:38:07.707Z",
+  "updatedAt": "2026-12-25T03:05:27.933Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
       "name": "Jordan Ranch Portal",
       "type": "softr",
-      "url": "https://jordanranch.softr.app/magic-authentication",
       "alertEmail": "jonathantubay@ymail.com",
       "id": "jordan-ranch-portal",
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-25T01:36:22.381Z",
+      "url": "https://jordanranch.softr.app/magic-authentication",
+      "checkedAt": "2026-12-25T03:03:45.028Z",
       "status": "down",
-      "responseMs": 24185,
+      "responseMs": 23782,
       "error": "Magic link expired",
       "components": [
         {
@@ -45,15 +45,15 @@
       "airtableId": "recUS1iqlfWojro2l",
       "name": "Kingdomlandkids",
       "type": "shopify",
-      "url": "https://kingdomlandkids.com/",
       "alertEmail": "jonathantubay@ymail.com",
       "id": "kingdomlandkids",
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-25T01:36:22.681Z",
+      "url": "https://kingdomlandkids.com/",
+      "checkedAt": "2026-12-25T03:03:45.402Z",
       "status": "operational",
-      "responseMs": 263,
+      "responseMs": 302,
       "httpStatus": 200,
       "components": [
         {
@@ -91,15 +91,15 @@
       "airtableId": "rec9nsO0vYvGzSYrI",
       "name": "George Adams Insurance (GAI)",
       "type": "softr",
-      "url": "https://gainsurance.softr.app/magic-authentication",
       "alertEmail": "jonathantubay@ymail.com",
       "id": "george-adams-insurance-gai",
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-25T01:37:45.448Z",
+      "url": "https://gainsurance.softr.app/magic-authentication",
+      "checkedAt": "2026-12-25T03:05:05.999Z",
       "status": "down",
-      "responseMs": 24179,
+      "responseMs": 23780,
       "error": "Magic link expired",
       "components": [
         {
@@ -131,15 +131,15 @@
       "airtableId": "recPyNs4klp4TqijD",
       "name": "Kingdomland Playwatch",
       "type": "custom",
-      "url": "https://go.kingdomlandkids.com/login",
       "alertEmail": "jonathantubay@ymail.com",
       "id": "kingdomland-playwatch",
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-25T01:38:07.090Z",
+      "url": "https://go.kingdomlandkids.com/login",
+      "checkedAt": "2026-12-25T03:05:27.118Z",
       "status": "degraded",
-      "responseMs": 18619,
+      "responseMs": 17799,
       "components": [
         {
           "name": "Page loads",
@@ -151,7 +151,8 @@
         },
         {
           "name": "Navigation",
-          "status": "degraded"
+          "status": "degraded",
+          "detail": "No menu found on /privacy-agreement"
         },
         {
           "name": "No errors",
@@ -161,7 +162,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "72 day(s) until renewal"
+          "detail": "71 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/kingdomland-playwatch.jpg"
@@ -170,15 +171,15 @@
       "airtableId": "recZmxIPvPMwHPcq8",
       "name": "Tool Mart, Inc",
       "type": "shopify",
-      "url": "https://www.toolmarthou.com/",
       "alertEmail": "jonathantubay@ymail.com",
       "id": "tool-mart-inc",
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-25T01:38:07.383Z",
+      "url": "https://www.toolmarthou.com/",
+      "checkedAt": "2026-12-25T03:05:27.424Z",
       "status": "operational",
-      "responseMs": 278,
+      "responseMs": 291,
       "httpStatus": 200,
       "components": [
         {
@@ -216,15 +217,15 @@
       "airtableId": "rec2MN3De2lduBeCe",
       "name": "AnomalyX",
       "type": "shopify",
-      "url": "https://anomalyx.fit/",
       "alertEmail": "",
       "id": "anomalyx",
       "group": "",
       "alertThreshold": 0,
       "alertChannel": "email",
-      "checkedAt": "2026-12-25T01:38:07.683Z",
+      "url": "https://anomalyx.fit/",
+      "checkedAt": "2026-12-25T03:05:27.911Z",
       "status": "operational",
-      "responseMs": 272,
+      "responseMs": 241,
       "httpStatus": 200,
       "components": [
         {
