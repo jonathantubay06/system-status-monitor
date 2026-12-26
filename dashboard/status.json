@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:05:15.767Z",
+  "updatedAt": "2026-12-26T00:05:22.080Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,11 +11,10 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2026-12-25T23:03:32.513Z",
+      "checkedAt": "2026-12-26T00:03:39.393Z",
       "status": "down",
-      "responseMs": 47718,
-      "httpStatus": 200,
-      "pageTitle": "Sign in",
+      "responseMs": 23801,
+      "error": "Magic link expired",
       "components": [
         {
           "name": "Page loads",
@@ -23,21 +22,16 @@
         },
         {
           "name": "Login",
-          "status": "operational"
+          "status": "down",
+          "detail": "Magic link expired or invalid"
         },
         {
-          "name": "Navigation",
-          "status": "operational"
-        },
-        {
-          "name": "No errors",
-          "status": "operational",
-          "detail": null
+          "name": "App content",
+          "status": "down"
         },
         {
           "name": "Data loads",
-          "status": "down",
-          "detail": "No data detected"
+          "status": "down"
         },
         {
           "name": "SSL certificate",
@@ -57,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2026-12-25T23:03:32.883Z",
+      "checkedAt": "2026-12-26T00:03:39.741Z",
       "status": "operational",
-      "responseMs": 310,
+      "responseMs": 280,
       "httpStatus": 200,
       "components": [
         {
@@ -103,9 +97,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2026-12-25T23:04:54.122Z",
+      "checkedAt": "2026-12-26T00:05:00.469Z",
       "status": "down",
-      "responseMs": 23873,
+      "responseMs": 23784,
       "error": "Magic link expired",
       "components": [
         {
@@ -143,9 +137,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2026-12-25T23:05:14.845Z",
+      "checkedAt": "2026-12-26T00:05:21.439Z",
       "status": "degraded",
-      "responseMs": 17979,
+      "responseMs": 17706,
       "components": [
         {
           "name": "Page loads",
@@ -183,9 +177,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2026-12-25T23:05:15.215Z",
+      "checkedAt": "2026-12-26T00:05:21.792Z",
       "status": "operational",
-      "responseMs": 357,
+      "responseMs": 332,
       "httpStatus": 200,
       "components": [
         {
@@ -229,9 +223,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2026-12-25T23:05:15.746Z",
+      "checkedAt": "2026-12-26T00:05:22.058Z",
       "status": "operational",
-      "responseMs": 368,
+      "responseMs": 243,
       "httpStatus": 200,
       "components": [
         {
