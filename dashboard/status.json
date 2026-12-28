@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:06:36.221Z",
+  "updatedAt": "2026-12-28T21:10:43.345Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,9 +11,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2026-12-28T21:04:09.661Z",
+      "checkedAt": "2026-12-28T21:09:01.305Z",
       "status": "down",
-      "responseMs": 24223,
+      "responseMs": 24112,
       "error": "Magic link expired",
       "components": [
         {
@@ -51,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2026-12-28T21:04:09.973Z",
+      "checkedAt": "2026-12-28T21:09:01.587Z",
       "status": "operational",
-      "responseMs": 254,
+      "responseMs": 244,
       "httpStatus": 200,
       "components": [
         {
@@ -97,9 +97,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2026-12-28T21:05:32.562Z",
+      "checkedAt": "2026-12-28T21:10:23.547Z",
       "status": "down",
-      "responseMs": 24154,
+      "responseMs": 23978,
       "error": "Magic link expired",
       "components": [
         {
@@ -137,10 +137,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2026-12-28T21:06:35.369Z",
-      "status": "down",
-      "responseMs": 17635,
-      "error": "Login redirect failed",
+      "checkedAt": "2026-12-28T21:10:42.777Z",
+      "status": "degraded",
+      "responseMs": 16616,
       "components": [
         {
           "name": "Page loads",
@@ -148,8 +147,17 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Still on login page after submit"
+          "status": "operational"
+        },
+        {
+          "name": "Navigation",
+          "status": "degraded",
+          "detail": "No menu found on /privacy-agreement"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "SSL certificate",
@@ -169,9 +177,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2026-12-28T21:06:35.727Z",
+      "checkedAt": "2026-12-28T21:10:43.085Z",
       "status": "operational",
-      "responseMs": 334,
+      "responseMs": 283,
       "httpStatus": 200,
       "components": [
         {
@@ -215,9 +223,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2026-12-28T21:06:36.198Z",
+      "checkedAt": "2026-12-28T21:10:43.331Z",
       "status": "operational",
-      "responseMs": 229,
+      "responseMs": 224,
       "httpStatus": 200,
       "components": [
         {
