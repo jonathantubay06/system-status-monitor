@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:05:09.467Z",
+  "updatedAt": "2026-12-29T23:05:16.677Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,7 +11,7 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2026-12-29T22:03:26.755Z",
+      "checkedAt": "2026-12-29T23:03:32.835Z",
       "status": "down",
       "responseMs": 23786,
       "error": "Magic link expired",
@@ -36,7 +36,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "72 day(s) until renewal"
+          "detail": "71 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/jordan-ranch-portal.jpg"
@@ -51,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2026-12-29T22:03:27.061Z",
+      "checkedAt": "2026-12-29T23:03:33.101Z",
       "status": "operational",
-      "responseMs": 240,
+      "responseMs": 253,
       "httpStatus": 200,
       "components": [
         {
@@ -97,9 +97,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2026-12-29T22:04:47.752Z",
+      "checkedAt": "2026-12-29T23:04:55.181Z",
       "status": "down",
-      "responseMs": 23746,
+      "responseMs": 23738,
       "error": "Magic link expired",
       "components": [
         {
@@ -122,7 +122,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "72 day(s) until renewal"
+          "detail": "71 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/george-adams-insurance-gai.jpg"
@@ -137,9 +137,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2026-12-29T22:05:08.413Z",
+      "checkedAt": "2026-12-29T23:05:16.118Z",
       "status": "degraded",
-      "responseMs": 17583,
+      "responseMs": 17637,
       "components": [
         {
           "name": "Page loads",
@@ -177,9 +177,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2026-12-29T22:05:08.704Z",
+      "checkedAt": "2026-12-29T23:05:16.423Z",
       "status": "operational",
-      "responseMs": 269,
+      "responseMs": 293,
       "httpStatus": 200,
       "components": [
         {
@@ -209,7 +209,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "34 day(s) until renewal"
+          "detail": "33 day(s) until renewal"
         }
       ]
     },
@@ -223,9 +223,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2026-12-29T22:05:09.445Z",
+      "checkedAt": "2026-12-29T23:05:16.655Z",
       "status": "operational",
-      "responseMs": 453,
+      "responseMs": 217,
       "httpStatus": 200,
       "components": [
         {
@@ -255,7 +255,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "44 day(s) until renewal"
+          "detail": "43 day(s) until renewal"
         }
       ]
     }
