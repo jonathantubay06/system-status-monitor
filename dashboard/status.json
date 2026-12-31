@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:05:23.092Z",
+  "updatedAt": "2026-12-31T07:04:57.102Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,9 +11,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2026-12-31T06:03:38.668Z",
+      "checkedAt": "2026-12-31T07:03:18.676Z",
       "status": "down",
-      "responseMs": 23976,
+      "responseMs": 24004,
       "error": "Magic link expired",
       "components": [
         {
@@ -51,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2026-12-31T06:03:39.054Z",
+      "checkedAt": "2026-12-31T07:03:19.088Z",
       "status": "operational",
-      "responseMs": 326,
+      "responseMs": 321,
       "httpStatus": 200,
       "components": [
         {
@@ -97,10 +97,11 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2026-12-31T06:05:00.531Z",
-      "status": "down",
-      "responseMs": 23842,
-      "error": "Magic link expired",
+      "checkedAt": "2026-12-31T07:04:35.141Z",
+      "status": "operational",
+      "responseMs": 47757,
+      "httpStatus": 200,
+      "pageTitle": "Login",
       "components": [
         {
           "name": "Page loads",
@@ -108,24 +109,28 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "operational",
+          "detail": "Content detected"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "70 day(s) until renewal"
         }
-      ],
-      "screenshot": "screenshots/george-adams-insurance-gai.jpg"
+      ]
     },
     {
       "airtableId": "recPyNs4klp4TqijD",
@@ -137,9 +142,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2026-12-31T06:05:22.306Z",
+      "checkedAt": "2026-12-31T07:04:55.749Z",
       "status": "degraded",
-      "responseMs": 18365,
+      "responseMs": 17726,
       "components": [
         {
           "name": "Page loads",
@@ -177,9 +182,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2026-12-31T06:05:22.731Z",
+      "checkedAt": "2026-12-31T07:04:56.701Z",
       "status": "operational",
-      "responseMs": 397,
+      "responseMs": 920,
       "httpStatus": 200,
       "components": [
         {
@@ -223,9 +228,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2026-12-31T06:05:23.071Z",
+      "checkedAt": "2026-12-31T07:04:57.078Z",
       "status": "operational",
-      "responseMs": 291,
+      "responseMs": 341,
       "httpStatus": 200,
       "components": [
         {
