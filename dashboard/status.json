@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:04:56.865Z",
+  "updatedAt": "2026-12-31T19:05:07.529Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,9 +11,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2026-12-31T18:03:12.702Z",
+      "checkedAt": "2026-12-31T19:03:19.179Z",
       "status": "down",
-      "responseMs": 23779,
+      "responseMs": 23785,
       "error": "Magic link expired",
       "components": [
         {
@@ -51,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2026-12-31T18:03:13.035Z",
+      "checkedAt": "2026-12-31T19:03:19.495Z",
       "status": "operational",
-      "responseMs": 295,
+      "responseMs": 270,
       "httpStatus": 200,
       "components": [
         {
@@ -97,9 +97,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2026-12-31T18:04:33.774Z",
+      "checkedAt": "2026-12-31T19:04:40.261Z",
       "status": "down",
-      "responseMs": 23769,
+      "responseMs": 23798,
       "error": "Magic link expired",
       "components": [
         {
@@ -137,9 +137,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2026-12-31T18:04:55.668Z",
+      "checkedAt": "2026-12-31T19:05:05.926Z",
       "status": "degraded",
-      "responseMs": 18545,
+      "responseMs": 22836,
       "components": [
         {
           "name": "Page loads",
@@ -177,9 +177,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2026-12-31T18:04:56.066Z",
+      "checkedAt": "2026-12-31T19:05:06.461Z",
       "status": "operational",
-      "responseMs": 373,
+      "responseMs": 509,
       "httpStatus": 200,
       "components": [
         {
@@ -223,9 +223,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2026-12-31T18:04:56.843Z",
+      "checkedAt": "2026-12-31T19:05:07.508Z",
       "status": "operational",
-      "responseMs": 744,
+      "responseMs": 639,
       "httpStatus": 200,
       "components": [
         {
