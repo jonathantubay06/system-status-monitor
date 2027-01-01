@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:07:12.510Z",
+  "updatedAt": "2027-01-01T04:05:26.424Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,10 +11,11 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2027-01-01T03:05:27.937Z",
+      "checkedAt": "2027-01-01T04:03:48.545Z",
       "status": "down",
-      "responseMs": 24045,
-      "error": "Magic link expired",
+      "responseMs": 48197,
+      "httpStatus": 200,
+      "pageTitle": "Sign in",
       "components": [
         {
           "name": "Page loads",
@@ -22,16 +23,21 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "down",
+          "detail": "No data detected"
         },
         {
           "name": "SSL certificate",
@@ -51,9 +57,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2027-01-01T03:05:28.368Z",
+      "checkedAt": "2027-01-01T04:03:48.877Z",
       "status": "operational",
-      "responseMs": 309,
+      "responseMs": 272,
       "httpStatus": 200,
       "components": [
         {
@@ -97,10 +103,11 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2027-01-01T03:06:50.615Z",
-      "status": "down",
-      "responseMs": 24061,
-      "error": "Magic link expired",
+      "checkedAt": "2027-01-01T04:05:05.892Z",
+      "status": "operational",
+      "responseMs": 48172,
+      "httpStatus": 200,
+      "pageTitle": "Login",
       "components": [
         {
           "name": "Page loads",
@@ -108,24 +115,28 @@
         },
         {
           "name": "Login",
-          "status": "down",
-          "detail": "Magic link expired or invalid"
+          "status": "operational"
         },
         {
-          "name": "App content",
-          "status": "down"
+          "name": "Navigation",
+          "status": "operational"
+        },
+        {
+          "name": "No errors",
+          "status": "operational",
+          "detail": null
         },
         {
           "name": "Data loads",
-          "status": "down"
+          "status": "operational",
+          "detail": "Content detected"
         },
         {
           "name": "SSL certificate",
           "status": "operational",
           "detail": "69 day(s) until renewal"
         }
-      ],
-      "screenshot": "screenshots/george-adams-insurance-gai.jpg"
+      ]
     },
     {
       "airtableId": "recPyNs4klp4TqijD",
@@ -137,9 +148,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2027-01-01T03:07:11.331Z",
+      "checkedAt": "2027-01-01T04:05:25.756Z",
       "status": "degraded",
-      "responseMs": 17803,
+      "responseMs": 17189,
       "components": [
         {
           "name": "Page loads",
@@ -177,9 +188,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2027-01-01T03:07:11.785Z",
+      "checkedAt": "2027-01-01T04:05:26.101Z",
       "status": "operational",
-      "responseMs": 395,
+      "responseMs": 318,
       "httpStatus": 200,
       "components": [
         {
@@ -223,9 +234,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2027-01-01T03:07:12.488Z",
+      "checkedAt": "2027-01-01T04:05:26.385Z",
       "status": "operational",
-      "responseMs": 461,
+      "responseMs": 222,
       "httpStatus": 200,
       "components": [
         {
