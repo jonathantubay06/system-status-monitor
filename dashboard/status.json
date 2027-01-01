@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:05:29.171Z",
+  "updatedAt": "2027-01-01T02:05:01.416Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,9 +11,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2027-01-01T01:03:45.063Z",
+      "checkedAt": "2027-01-01T02:03:18.264Z",
       "status": "down",
-      "responseMs": 24134,
+      "responseMs": 23753,
       "error": "Magic link expired",
       "components": [
         {
@@ -51,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2027-01-01T01:03:45.666Z",
+      "checkedAt": "2027-01-01T02:03:18.658Z",
       "status": "operational",
-      "responseMs": 579,
+      "responseMs": 332,
       "httpStatus": 200,
       "components": [
         {
@@ -97,9 +97,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2027-01-01T01:05:07.834Z",
+      "checkedAt": "2027-01-01T02:04:39.354Z",
       "status": "down",
-      "responseMs": 24054,
+      "responseMs": 23786,
       "error": "Magic link expired",
       "components": [
         {
@@ -137,9 +137,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2027-01-01T01:05:28.516Z",
+      "checkedAt": "2027-01-01T02:05:00.486Z",
       "status": "degraded",
-      "responseMs": 17707,
+      "responseMs": 17766,
       "components": [
         {
           "name": "Page loads",
@@ -162,7 +162,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "65 day(s) until renewal"
+          "detail": "64 day(s) until renewal"
         }
       ],
       "screenshot": "screenshots/kingdomland-playwatch.jpg"
@@ -177,9 +177,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2027-01-01T01:05:28.900Z",
+      "checkedAt": "2027-01-01T02:05:00.825Z",
       "status": "operational",
-      "responseMs": 362,
+      "responseMs": 323,
       "httpStatus": 200,
       "components": [
         {
@@ -223,9 +223,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2027-01-01T01:05:29.155Z",
+      "checkedAt": "2027-01-01T02:05:01.393Z",
       "status": "operational",
-      "responseMs": 236,
+      "responseMs": 366,
       "httpStatus": 200,
       "components": [
         {
