@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:05:06.820Z",
+  "updatedAt": "2027-01-02T01:04:52.640Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,9 +11,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2027-01-02T00:03:23.635Z",
+      "checkedAt": "2027-01-02T01:03:09.436Z",
       "status": "down",
-      "responseMs": 23810,
+      "responseMs": 23904,
       "error": "Magic link expired",
       "components": [
         {
@@ -51,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2027-01-02T00:03:24.289Z",
+      "checkedAt": "2027-01-02T01:03:09.888Z",
       "status": "operational",
-      "responseMs": 585,
+      "responseMs": 404,
       "httpStatus": 200,
       "components": [
         {
@@ -83,7 +83,7 @@
         {
           "name": "SSL certificate",
           "status": "operational",
-          "detail": "59 day(s) until renewal"
+          "detail": "58 day(s) until renewal"
         }
       ]
     },
@@ -97,9 +97,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2027-01-02T00:04:45.013Z",
+      "checkedAt": "2027-01-02T01:04:31.101Z",
       "status": "down",
-      "responseMs": 23778,
+      "responseMs": 23810,
       "error": "Magic link expired",
       "components": [
         {
@@ -137,9 +137,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2027-01-02T00:05:05.703Z",
+      "checkedAt": "2027-01-02T01:04:51.901Z",
       "status": "degraded",
-      "responseMs": 17716,
+      "responseMs": 17692,
       "components": [
         {
           "name": "Page loads",
@@ -177,9 +177,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2027-01-02T00:05:06.222Z",
+      "checkedAt": "2027-01-02T01:04:52.285Z",
       "status": "operational",
-      "responseMs": 491,
+      "responseMs": 370,
       "httpStatus": 200,
       "components": [
         {
@@ -223,9 +223,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2027-01-02T00:05:06.800Z",
+      "checkedAt": "2027-01-02T01:04:52.619Z",
       "status": "operational",
-      "responseMs": 537,
+      "responseMs": 305,
       "httpStatus": 200,
       "components": [
         {
