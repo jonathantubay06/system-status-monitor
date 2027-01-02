@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T17:16:12.021Z",
+  "updatedAt": "2027-01-02T18:07:39.404Z",
   "results": [
     {
       "airtableId": "recBJcopy2vZyLcHx",
@@ -11,9 +11,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://jordanranch.softr.app/magic-authentication",
-      "checkedAt": "2027-01-02T17:14:28.352Z",
+      "checkedAt": "2027-01-02T18:05:56.231Z",
       "status": "down",
-      "responseMs": 70640,
+      "responseMs": 24043,
       "error": "Magic link expired",
       "components": [
         {
@@ -51,9 +51,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://kingdomlandkids.com/",
-      "checkedAt": "2027-01-02T17:14:28.732Z",
+      "checkedAt": "2027-01-02T18:05:56.521Z",
       "status": "operational",
-      "responseMs": 297,
+      "responseMs": 262,
       "httpStatus": 200,
       "components": [
         {
@@ -97,9 +97,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://gainsurance.softr.app/magic-authentication",
-      "checkedAt": "2027-01-02T17:15:50.465Z",
+      "checkedAt": "2027-01-02T18:07:18.994Z",
       "status": "down",
-      "responseMs": 23912,
+      "responseMs": 24163,
       "error": "Magic link expired",
       "components": [
         {
@@ -137,9 +137,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://go.kingdomlandkids.com/login",
-      "checkedAt": "2027-01-02T17:16:10.567Z",
-      "status": "degraded",
-      "responseMs": 17291,
+      "checkedAt": "2027-01-02T18:07:38.773Z",
+      "status": "operational",
+      "responseMs": 18769,
       "components": [
         {
           "name": "Page loads",
@@ -151,8 +151,7 @@
         },
         {
           "name": "Navigation",
-          "status": "degraded",
-          "detail": "No menu found on /privacy-agreement"
+          "status": "operational"
         },
         {
           "name": "No errors",
@@ -164,8 +163,7 @@
           "status": "operational",
           "detail": "63 day(s) until renewal"
         }
-      ],
-      "screenshot": "screenshots/kingdomland-playwatch.jpg"
+      ]
     },
     {
       "airtableId": "recZmxIPvPMwHPcq8",
@@ -177,9 +175,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://www.toolmarthou.com/",
-      "checkedAt": "2027-01-02T17:16:11.069Z",
+      "checkedAt": "2027-01-02T18:07:39.135Z",
       "status": "operational",
-      "responseMs": 455,
+      "responseMs": 336,
       "httpStatus": 200,
       "components": [
         {
@@ -223,9 +221,9 @@
       "alertThreshold": 0,
       "alertChannel": "email",
       "url": "https://anomalyx.fit/",
-      "checkedAt": "2027-01-02T17:16:11.997Z",
+      "checkedAt": "2027-01-02T18:07:39.385Z",
       "status": "operational",
-      "responseMs": 850,
+      "responseMs": 221,
       "httpStatus": 200,
       "components": [
         {
